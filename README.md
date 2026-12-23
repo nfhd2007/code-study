@@ -40,4 +40,4 @@ if __name__ == "__main__":
 - 我会标注 “good first issue” 帮助新人入手
 
 ## 许可
-本项目使用 Creative Commons Zero v1.0（CC0-1.0）。
+代码部分采用 MITNC-1.0（MIT + NO CLAUDE）协议，详见 [LICENSE](LICENSE)。
